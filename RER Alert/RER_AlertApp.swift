@@ -1,14 +1,13 @@
-//
-//  RER_AlertApp.swift
-//  RER Alert
-//
-//  Created by Ianis Cornean on 1/20/26.
-//
-
 import SwiftUI
+import FirebaseCore
 
 @main
-struct RER_AlertApp: App {
+struct RERAlertApp: App {
+    
+    init() {
+        FirebaseApp.configure()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
